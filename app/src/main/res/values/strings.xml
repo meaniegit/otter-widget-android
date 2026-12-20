@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Otter</string>
+    <string name="widget_description">A pixel otter floating on its back in a pond. Tap to pet, feed, and splash.</string>
+</resources>
